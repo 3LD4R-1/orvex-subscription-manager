@@ -1,0 +1,34 @@
+{
+  "name": "orvex-subscription-manager",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:chrome": "vite build --outDir dist-chrome && node scripts/postbuild-chrome.mjs",
+    "build:firefox": "vite build --outDir dist-firefox && node scripts/postbuild-firefox.mjs",
+    "build": "npm run build:chrome && npm run build:firefox",
+    "package": "node scripts/package-release.mjs",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.33",
+    "@sveltejs/vite-plugin-svelte": "^7.3.0",
+    "@tsconfig/svelte": "^5.0.8",
+    "@types/chrome": "^0.3.0",
+    "@types/node": "^24.13.3",
+    "autoprefixer": "^10.6.1",
+    "postcss": "^8.5.28",
+    "svelte": "^5.57.0",
+    "svelte-check": "^4.7.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~6.0.2",
+    "vite": "^8.3.0",
+    "web-ext": "^10.8.0"
+  },
+  "dependencies": {
+    "lucide-svelte": "^1.0.1"
+  },
+  "license": "GPL-3.0-only"
+}

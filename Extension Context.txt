@@ -1,0 +1,7 @@
+Project: Subscription Manager Extension 
+
+License: GPL 
+
+Core Feature: Automated detection of online subscriptions via checkout pages using a background script (Manifest V3). 
+
+Secondary Feature: A universal manual entry button in the popup UI to log missed online subscriptions, as well as categorize other financial obligations like Rent, Utility Bills, and Borrowed Money/IOUs.
