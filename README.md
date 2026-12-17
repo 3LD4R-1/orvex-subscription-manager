@@ -1,6 +1,16 @@
 # Orvex - Subscription Manager
 
-**Orvex** is a 100% local-first, zero-account, zero-telemetry browser extension (Manifest V3) for **Chrome**, **Firefox Desktop**, and **Firefox for Android** that automatically detects online subscriptions on checkout pages and tracks recurring financial obligations in one clean dashboard.
+**Orvex** is a 100% local-first, zero-account, zero-telemetry browser extension (Manifest V3) for **Chrome**, **Microsoft Edge**, **Firefox Desktop**, and **Firefox for Android** that automatically detects online subscriptions on checkout pages and tracks recurring financial obligations in one clean dashboard.
+
+## Install
+
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/hgfgojepdoglnahmejagchimfganbcbj)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/orvex-subscription-manager/)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft_Edge_Add--ons-Install-0078D7?style=for-the-badge)](https://microsoftedge.microsoft.com/addons/detail/orvex-subscription-mana/jfoeoaogicpbhceplanjkdnoapidmnan)
+
+- **Chrome, Brave, Opera, Vivaldi, & Arc:** Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/hgfgojepdoglnahmejagchimfganbcbj)
+- **Firefox (Desktop & Android):** Install from [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/orvex-subscription-manager/)
+- **Microsoft Edge:** Install from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/orvex-subscription-mana/jfoeoaogicpbhceplanjkdnoapidmnan)
 
 ---
 
