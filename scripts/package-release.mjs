@@ -163,6 +163,7 @@ console.log(`[Orvex] Created releases/orvex-firefox.zip (${firefoxEntries.length
 const EXCLUDED_TOP_DIRS = new Set([
   'node_modules',
   'releases',
+  'store-assets',
   '.git',
   '.idea',
 ]);

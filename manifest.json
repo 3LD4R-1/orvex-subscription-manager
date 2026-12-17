@@ -3,7 +3,7 @@
   "name": "Orvex - Subscription Manager",
   "short_name": "Orvex",
   "version": "1.0.0",
-  "description": "100% local-first subscription manager. Automatically detect recurring checkouts and track financial obligations with zero accounts or cloud sync.",
+  "description": "100% local-first subscription manager. Auto-detects checkouts and tracks recurring bills with local renewal reminders.",
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",
